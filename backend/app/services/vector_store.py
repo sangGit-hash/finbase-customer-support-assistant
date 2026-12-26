@@ -1,4 +1,5 @@
 ﻿import os
+import time
 import chromadb
 from dotenv import load_dotenv
 from google import genai
@@ -26,13 +27,19 @@ class GeminiEmbedder:
             return res.embeddings[0].values
 
         all_embeddings = []
-        for i in range(0, len(texts), batch_size):
+        total = len(texts)
+        for i in range(0, total, batch_size):
             batch = texts[i : i + batch_size]
             res = self.client.models.embed_content(
                 model=self.model,
                 contents=batch,
             )
             all_embeddings.extend([e.values for e in res.embeddings])
+            done = min(i + batch_size, total)
+            if show_progress_bar:
+                print(f"Embedded {done}/{total} chunks...")
+            if done < total:
+                time.sleep(22)  # Stay under free-tier 100 req/min limit
         return all_embeddings
 
 def get_embedder() -> GeminiEmbedder:
