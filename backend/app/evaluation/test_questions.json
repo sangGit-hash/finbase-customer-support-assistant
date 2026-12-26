@@ -1,0 +1,20 @@
+﻿[
+  {"question": "What is the minimum and maximum deposit for a single Fixed Deposit?", "expected_source": "sample_1.pdf", "expected_keywords": ["1,000", "50,00,000"], "unanswerable": false},
+  {"question": "What is the senior citizen FD interest rate for 1 year to less than 2 years?", "expected_source": "sample_1.pdf", "expected_keywords": ["8.00%"], "unanswerable": false},
+  {"question": "What is the penalty if I break my Fixed Deposit before maturity?", "expected_source": "sample_1.pdf", "expected_keywords": ["1.00%", "7 days"], "unanswerable": false},
+  {"question": "What is the minimum amount to start a Mutual Fund SIP or buy 24K digital gold?", "expected_source": "sample_1.pdf", "expected_keywords": ["100", "10"], "unanswerable": false},
+  {"question": "What is the UPI outward transfer limit during the first 24 hours after resetting my PIN?", "expected_source": "sample_2.pdf", "expected_keywords": ["5,000", "24 hours"], "unanswerable": false},
+  {"question": "How long does auto-reversal take for a failed UPI debit and what is the delay compensation?", "expected_source": "sample_2.pdf", "expected_keywords": ["T+2", "100"], "unanswerable": false},
+  {"question": "What does UPI response code U69 mean?", "expected_source": "sample_2.pdf", "expected_keywords": ["timeout"], "unanswerable": false},
+  {"question": "What is the annual fee and waiver threshold for the FinBase Luxe credit card?", "expected_source": "sample_3.pdf", "expected_keywords": ["999", "1,20,000"], "unanswerable": false},
+  {"question": "What is the foreign currency markup on the FinBase Metal credit card?", "expected_source": "sample_3.pdf", "expected_keywords": ["1.00%"], "unanswerable": false},
+  {"question": "What is the monthly finance charge (APR) on unpaid credit card balances?", "expected_source": "sample_3.pdf", "expected_keywords": ["3.49%", "41.88%"], "unanswerable": false},
+  {"question": "What is the minimum average balance required for a FinBase Digital Savings Account?", "expected_source": "sample_4.pdf", "expected_keywords": ["zero"], "unanswerable": false},
+  {"question": "What interest rate applies to savings account balances above 10,00,000?", "expected_source": "sample_4.pdf", "expected_keywords": ["7.00%"], "unanswerable": false},
+  {"question": "What is the foreclosure charge if I close my personal loan before 24 months?", "expected_source": "sample_5.pdf", "expected_keywords": ["3%", "18%"], "unanswerable": false},
+  {"question": "What is the minimum CIBIL score and net monthly salary for salaried personal loans?", "expected_source": "sample_5.pdf", "expected_keywords": ["720", "25,000"], "unanswerable": false},
+  {"question": "What are the Video KYC operating hours and required items?", "expected_source": "sample_6.pdf", "expected_keywords": ["9:00 AM", "8:00 PM", "PAN"], "unanswerable": false},
+  {"question": "What is my liability if I report third-party electronic fraud within 3 calendar days?", "expected_source": "sample_6.pdf", "expected_keywords": ["Zero Liability", "100%"], "unanswerable": false},
+  {"question": "Does FinBase offer a 30-year home loan?", "expected_source": null, "expected_keywords": [], "unanswerable": true},
+  {"question": "What is the current Bitcoin price and how do I trade crypto on FinBase?", "expected_source": null, "expected_keywords": [], "unanswerable": true}
+]
