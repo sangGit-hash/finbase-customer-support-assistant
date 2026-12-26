@@ -1,7 +1,11 @@
-﻿import chromadb
+﻿import os
+import chromadb
+from dotenv import load_dotenv
 from google import genai
 from typing import List, Dict
-from app.config import VECTOR_DB_PATH, COLLECTION_NAME, GEMINI_API_KEY
+from app.config import VECTOR_DB_PATH, COLLECTION_NAME
+
+load_dotenv()
 
 EMBEDDING_MODEL_NAME = "gemini-embedding-001"
 
@@ -34,7 +38,8 @@ class GeminiEmbedder:
 def get_embedder() -> GeminiEmbedder:
     global _embedder
     if _embedder is None:
-        _embedder = GeminiEmbedder(api_key=GEMINI_API_KEY)
+        api_key = os.getenv("GEMINI_API_KEY")
+        _embedder = GeminiEmbedder(api_key=api_key)
     return _embedder
 
 def get_collection():
