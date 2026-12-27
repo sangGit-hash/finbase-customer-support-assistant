@@ -1,4 +1,4 @@
-﻿from typing import List, Dict, Optional
+from typing import List, Dict, Optional
 from app.config import TOP_K, MAX_DISTANCE_THRESHOLD
 from app.services.vector_store import get_embedder, get_collection
 
@@ -10,7 +10,7 @@ def retrieve_context(
 ) -> List[Dict]:
     embedder = get_embedder()
     collection = get_collection()
-    query_embedding = embedder.encode([query]).tolist()
+    query_embedding = embedder.encode([query])
     where_filter = {"category": category} if category else None
     results = collection.query(
         query_embeddings=query_embedding,
